@@ -202,7 +202,8 @@
   --gh-control-hover: #262c36;     /* control-bgColor-hover */
   --gh-border: #3d444d;            /* borderColor-default */
   --gh-border-muted: #3d444d66;    /* hairlines between rows */
-  --gh-fg: #f0f6fc;                /* fgColor-default */
+  --gh-fg: #c9d1d9;                /* body text: GitHub Dark's pre-2024 fgColor-default, softer than #f0f6fc */
+  --gh-fg-emphasis: #f0f6fc;       /* fgColor-default today: headings and active tab */
   --gh-fg-muted: #9198a1;          /* fgColor-muted */
   --gh-fg-disabled: #656c76;       /* fgColor-disabled */
   --gh-accent: #4493f8;            /* fgColor-accent */
@@ -561,7 +562,7 @@ div select {
 
 category-panel::part(heading)
 {
-	color: var(--gh-fg);
+	color: var(--gh-fg-emphasis);
 	font-size: 12px;
 	height: 22px;
 	line-height: 25px;
@@ -614,6 +615,7 @@ div#gcont div.row.Header {
   background-color: transparent;
 }
 div#gcont div.row.Header span {
+	color: var(--gh-fg-emphasis);
 	background: transparent url(./images/status_icons.png) no-repeat 0 -288px;
   padding-left: 17px;
 }
@@ -683,6 +685,7 @@ a.dlg-close:link,a.dlg-close:visited
 }
 
 .dlg-header {
+	color: var(--gh-fg-emphasis);
 	text-transform: uppercase;
 	text-shadow: none;
 	border-bottom: 1px solid var(--gh-border);
@@ -874,7 +877,7 @@ ul#tabbar {
 .tabbar li.nav-item.selected a.nav-link {
 	background:none;
 	border-bottom:2px solid var(--gh-underline);
-	color:var(--gh-fg);
+	color:var(--gh-fg-emphasis);
 	padding:4px 15px 5px;
 	font-weight:700;
 	text-shadow:none;
@@ -914,7 +917,7 @@ ul#tabbar {
 	background:none;
 	border:none;
 	border-bottom:2px solid var(--gh-underline);
-	color:var(--gh-fg);
+	color:var(--gh-fg-emphasis);
 	font-weight:600;
 	margin:0 2px 0 0;
 	padding:4px 15px 3px;

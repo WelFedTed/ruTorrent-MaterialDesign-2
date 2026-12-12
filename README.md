@@ -11,7 +11,7 @@ A ruTorrent 5 theme: the MaterialDesign theme recoloured with GitHub's Dark Mode
 | Page and tables | `#0d1117` canvas, `#11161d` zebra stripe |
 | Toolbar, status bar, panel and column headers, dialogs | `#151b23` |
 | Borders | `#3d444d` |
-| Text / secondary text | `#f0f6fc` / `#9198a1` |
+| Text / headings / secondary text | `#c9d1d9` / `#f0f6fc` / `#9198a1` |
 | Selected row and label, links, download speed | `#4493f8` on a blue tint |
 | Buttons and finished progress bars | `#238636` |
 | Seeding, upload speed | `#3fb950` |
