@@ -40,6 +40,6 @@ Then pick **MaterialDesign** in ruTorrent under Settings → User Interface → 
 
 ## Credits
 
-- Original MaterialDesign theme by Phlo ([phlooo/ruTorrent-MaterialDesign](https://github.com/phlooo/ruTorrent-MaterialDesign)), based on "Oblivion" by LesBleus; ruTorrent 5 port by the [ruTorrent](https://github.com/Novik/ruTorrent) maintainers.
+- Original MaterialDesign theme by Phlo ([phlooo/ruTorrent-MaterialDesign](https://github.com/phlooo/ruTorrent-MaterialDesign)), based on "Oblivion" by LesBleus, as updated for ruTorrent 5 in the [ruTorrent](https://github.com/Novik/ruTorrent) repository.
 - Icons from the [small-n-flat](https://github.com/paomedia/small-n-flat) pack by paomedia.
 - Colours from GitHub's [Primer primitives](https://github.com/primer/primitives).
