@@ -28,15 +28,16 @@ ruTorrent 5.x (built from the MaterialDesign theme that ships with ruTorrent v5.
 
 ## Install
 
-The theme's CSS refers to its own images as `plugins/theme/themes/MaterialDesign/...`, so it must be installed under the folder name `MaterialDesign`, replacing the bundled one. Back up the bundled theme first.
+Clone it into ruTorrent's themes folder as its own theme, named `Material Design 2`. The bundled MaterialDesign theme is left untouched.
 
 ```sh
 cd /path/to/rutorrent/plugins/theme/themes
-mv MaterialDesign MaterialDesign.orig
-git clone https://github.com/WelFedTed/ruTorrent-MaterialDesign-2.git MaterialDesign
+git clone https://github.com/WelFedTed/ruTorrent-MaterialDesign-2.git "Material Design 2"
 ```
 
-Then pick **MaterialDesign** in ruTorrent under Settings → User Interface → Theme, and reload the page (Ctrl+F5 to skip the cache).
+Then pick **Material Design 2** in ruTorrent under Settings → User Interface → Theme, and reload the page (Ctrl+F5 to skip the cache).
+
+The folder must be named exactly `Material Design 2`, because the theme's CSS loads two of its images from that path. To update later, run `git pull` inside that folder.
 
 ## Credits
 

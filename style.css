@@ -276,7 +276,7 @@ html,body
   --bs-dropdown-link-hover-bg: var(--gh-accent-emphasis);
   --bs-dropdown-link-active-color: #ffffff;
   --bs-dropdown-link-active-bg: var(--gh-accent-emphasis);
-  --loading-indicator-icon: url(../plugins/theme/themes/MaterialDesign/images/ajax-loader-small.gif);
+  --loading-indicator-icon: url("../plugins/theme/themes/Material Design 2/images/ajax-loader-small.gif");
   --loading-indicator-side-length: 34px;
 }
 #StatusBar {
@@ -316,7 +316,7 @@ panel-label {
 	--badge-background-color: var(--gh-counter);
 	--badge-padding: 0 0.5em;
 	--badge-border-radius: 2em;
-	--status-image: url(../plugins/theme/themes/MaterialDesign/images/status_icons.png);
+	--status-image: url("../plugins/theme/themes/Material Design 2/images/status_icons.png");
 }
 
 panel-label:hover {
