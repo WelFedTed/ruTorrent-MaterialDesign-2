@@ -1,13 +1,45 @@
-# ruTorrent-MaterialDesign
+# ruTorrent Material Design 2 — GitHub Dark
 
-cd /var/www/rutorrent/plugins/theme/themes
+A ruTorrent 5 theme: the MaterialDesign theme recoloured with GitHub's Dark Mode palette ([Primer](https://primer.style/) `dark` colours).
 
-git clone git://github.com/phlooo/ruTorrent-MaterialDesign.git MaterialDesign
+![GitHub Dark theme for ruTorrent](screenshots/github-dark.png)
 
-chown -R www-data:www-data /var/www/rutorrent/plugins/theme/themes/MaterialDesign
+## What it looks like
 
-//Screenshot
+| Part | GitHub Dark colour |
+| --- | --- |
+| Page and tables | `#0d1117` canvas, `#11161d` zebra stripe |
+| Toolbar, status bar, panel and column headers, dialogs | `#151b23` |
+| Borders | `#3d444d` |
+| Text / secondary text | `#f0f6fc` / `#9198a1` |
+| Selected row and label, links, download speed | `#4493f8` on a blue tint |
+| Buttons and finished progress bars | `#238636` |
+| Seeding, upload speed | `#3fb950` |
+| Active details tab | `#f78166` underline |
+| Sidebar counts | rounded grey pills |
 
-![material design 1](https://cloud.githubusercontent.com/assets/15751462/14882492/6557d300-0d39-11e6-82fb-5b600ada87a9.png)
+Progress bars go from amber (`#9e6a03`) to green as a torrent completes. The disk meter goes from green to red (`#da3633`) as the disk fills up. The chunks map uses GitHub's contribution-graph greens.
 
-![material design 2](https://cloud.githubusercontent.com/assets/15751462/14882542/9f0c4c70-0d39-11e6-81fb-b412a41e6c01.png)
+All colours are defined once as `--gh-*` CSS variables at the top of `style.css`, so you can tweak the palette in one place.
+
+## Requirements
+
+ruTorrent 5.x (built from the MaterialDesign theme that ships with ruTorrent v5.3.28). It will not work on ruTorrent 3.x/4.x.
+
+## Install
+
+The theme's CSS refers to its own images as `plugins/theme/themes/MaterialDesign/...`, so it must be installed under the folder name `MaterialDesign`, replacing the bundled one. Back up the bundled theme first.
+
+```sh
+cd /path/to/rutorrent/plugins/theme/themes
+mv MaterialDesign MaterialDesign.orig
+git clone https://github.com/WelFedTed/ruTorrent-MaterialDesign-2.git MaterialDesign
+```
+
+Then pick **MaterialDesign** in ruTorrent under Settings → User Interface → Theme, and reload the page (Ctrl+F5 to skip the cache).
+
+## Credits
+
+- Original MaterialDesign theme by Phlo ([phlooo/ruTorrent-MaterialDesign](https://github.com/phlooo/ruTorrent-MaterialDesign)), based on "Oblivion" by LesBleus; ruTorrent 5 port by the [ruTorrent](https://github.com/Novik/ruTorrent) maintainers.
+- Icons from the [small-n-flat](https://github.com/paomedia/small-n-flat) pack by paomedia.
+- Colours from GitHub's [Primer primitives](https://github.com/primer/primitives).
