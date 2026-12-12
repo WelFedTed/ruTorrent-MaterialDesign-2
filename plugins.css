@@ -62,10 +62,10 @@
 }
 
 .browseFrame {
-  border: 1px solid #161F25;
-  background-color: #273238;
+  border: 1px solid var(--gh-border);
+  background-color: var(--gh-canvas-muted);
 }
-.tskconsole, .exconsole, .console, .starterConsole { background: #333333 }
+.tskconsole, .exconsole, .console, .starterConsole { background: var(--gh-canvas-inset); color: var(--gh-fg); }
 #tsk_btns input.Button {
   margin: 0px 3px
 }
@@ -75,7 +75,7 @@
 }
 
 .cCell { color: black }
-#meter-disk-value {float: left; border: 1px inset #1b1b1b; border-bottom: none; background: #96CE00 url(./images/headers.png) repeat-x 0px -138px;}
+#meter-disk-value {float: left; border: none; background: var(--gh-success-emphasis);}
 #meter-disk-text, #meter-band-text {
   color: #fff;
   text-shadow: 0px 0px 2px #000;
@@ -90,35 +90,36 @@
   background-image: url(./images/dlg-toolbars.gif);
   background-position-y: -24px;
 }
-div#dlgAddRSS { background-color: #222222; border-top: 1px solid #333; border-right: 1px solid #1b1b1b; border-left: 1px solid #1b1b1b; border-bottom: 1px solid #000000; }
+div#dlgAddRSS { background-color: var(--gh-canvas-muted); border: 1px solid var(--gh-border); }
 #dlgAddRSS-header, #dlgAddRSS-header {
   background-image: url(./images/dlg-toolbars.gif);
   background-position-y: -48px;
 }
 
-.lf li input.TextboxFocus { background-color: transparent; color: #009DDD }
+.lf li input.TextboxFocus { background-color: transparent; color: var(--gh-accent) }
 
-.cCell { color:#333; }
+.cCell { color: var(--gh-fg-muted); }
 
-.Cell0 { background-color: #FFFDF0; border: 1px dotted #888888; }
-.Cell1 { background-color: #7EB400; }
-.Cell2 { background-color: #75A602; }
-.Cell3 { background-color: #6D9A02; }
-.Cell4 { background-color: #628C02; }
-.Cell5 { background-color: #5B8101; }
-.Cell6 { background-color: #527501; }
-.Cell7 { background-color: #4A6801; }
-.Cell8 { background-color: #435F01; }
-.Cell9 { background-color: #3B5401; }
-.CellA { background-color: #C1C3C3; }
-.CellB { background-color: #999A9A; }
-.CellC { background-color: #767776; }
-.CellD { background-color: #6B6C6B; }
-.CellE { background-color: #60605E; }
-.CellF { background-color: #000; color:#fff; }
+/* Chunks map: GitHub contribution-graph greens */
+.Cell0 { background-color: var(--gh-canvas-muted); border: 1px dotted var(--gh-border); }
+.Cell1 { background-color: #033a16; }
+.Cell2 { background-color: #04471b; }
+.Cell3 { background-color: #0e5a24; }
+.Cell4 { background-color: #196c2e; }
+.Cell5 { background-color: #217a35; }
+.Cell6 { background-color: #2a8b3e; }
+.Cell7 { background-color: #2ea043; }
+.Cell8 { background-color: #3fb950; }
+.Cell9 { background-color: #56d364; }
+.CellA { background-color: #9198a1; }
+.CellB { background-color: #7d8590; }
+.CellC { background-color: #656c76; }
+.CellD { background-color: #4f5660; }
+.CellE { background-color: #3d444d; }
+.CellF { background-color: #010409; color:#f0f6fc; }
 
 #tCellNotSupported { text-align: center; }
-#tRowNotSupported { vertical-align: middle; color: red; }
+#tRowNotSupported { vertical-align: middle; color: var(--gh-danger); }
 
 #dlgEditRules-header, #dlgEditRatioRules-header, #dlgEditFilters-header {
   background-image: url(./images/dlg-toolbars.gif);
@@ -126,7 +127,7 @@ div#dlgAddRSS { background-color: #222222; border-top: 1px solid #333; border-ri
 }
 div#dlgEditRules,div#dlgEditRatioRules { width:600px; }
 
-.lf_rru, .lf_rur { border:none; border-radius:2px; background-color:#2D2D2D;}
+.lf_rru, .lf_rur { border:1px solid var(--gh-border); border-radius:6px; background-color:var(--gh-canvas);}
 
 #exratio_buttons1 input.Button {margin:0px 3px;}
 
@@ -134,8 +135,8 @@ div#dlgEditRules,div#dlgEditRatioRules { width:600px; }
 #autodl-tb:hover { background: transparent url(./images/autodll-irc2.png) no-repeat center; }
 #autodl-multiselect-header { background-image: url("./images/dlg-autodl-irc.gif"); }
 
-.shieven { background: #191919; }
-.shiodd { background: #333333; }
+.shieven { background: var(--gh-canvas); }
+.shiodd { background: var(--gh-canvas-stripe); }
 
 div#webuiUpdateToggle.pause { background: transparent url(./images/pauseui.png) no-repeat; }
 div#webuiUpdateToggle.pause:hover {	background: transparent url(./images/pauseuih.png) no-repeat; }
@@ -158,24 +159,24 @@ div#linkseedboxmanager:hover { background: transparent url(./images/seedboxmanag
 div#plugin { background: transparent url(./images/plugin.png) no-repeat; }
 div#plugin:hover { background: transparent url(./images/pluginh.png) no-repeat; }
 
-#maillayout #letterform table tr td { background: #181818 }
-#maillayout #replyform table tr td { background: #181818 }
+#maillayout #letterform table tr td { background: var(--gh-canvas) }
+#maillayout #replyform table tr td { background: var(--gh-canvas) }
 
 div#chat { background-image: url(./images/chat.png); }
 div#chat:hover { background-image: url(./images/chat3.png); }
 div#tchat div.dlg-header { background-image: url(./images/chat2.png); }
 
 #userlist, #chatselect, #chatarea, #chatselect option {
-  border:none !important;
-  background-color:#6F6F6F !important;
-  border-radius:2px !important;
-  color:#fff !important;
+  border:1px solid var(--gh-border) !important;
+  background-color:var(--gh-canvas) !important;
+  border-radius:6px !important;
+  color:var(--gh-fg) !important;
 }
 
 div#logoff { background-image: url(./images/logoff.png); }
 div#logoff:hover { background-image: url(./images/logoff3.png); }
 div#logoffDlg div.dlg-header { background-image: url(./images/logoff2.png); }
 
-.noty_alert, .noty_success { color: #000000; text-shadow: 0 -1px 0 #ffffff }
+.noty_alert, .noty_success { color: #000000; text-shadow: none }
 
-#port-ip-text { color: #FFF; }
+#port-ip-text { color: var(--gh-fg-muted); }

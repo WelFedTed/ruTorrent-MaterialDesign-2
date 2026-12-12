@@ -16,8 +16,9 @@ plugin.allDone = function()
 		var plg = thePlugins.get(name);
 		if(plg && plg.enabled)
 		{
-			plg.prgStartColor = new RGBackground("#8fbc00");
-			plg.prgEndColor = new RGBackground("#d76000");
+			// GitHub Dark: green while there is room, red when nearly full
+			plg.prgStartColor = new RGBackground("#238636");
+			plg.prgEndColor = new RGBackground("#da3633");
 		}
 	});
 }
@@ -26,6 +27,7 @@ plugin.oldTableCreate = dxSTable.prototype.create;
 dxSTable.prototype.create = function(ele, styles, aName)
 {
 	plugin.oldTableCreate.call(this, ele, styles, aName);
-	this.prgStartColor = new RGBackground("#d76000");
-	this.prgEndColor = new RGBackground("#8fbc00");
+	// GitHub Dark: attention amber while downloading, success green when done
+	this.prgStartColor = new RGBackground("#9e6a03");
+	this.prgEndColor = new RGBackground("#238636");
 }
